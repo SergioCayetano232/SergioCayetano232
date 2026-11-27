@@ -37,4 +37,3 @@
 
 ![Lenguajes más usados](./profile/top-langs.svg)
 
-![Estadísticas](./profile/stats.svg)
