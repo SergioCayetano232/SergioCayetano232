@@ -1,0 +1,53 @@
+# Genera las tarjetas de estadísticas dentro de tu repositorio de perfil.
+# Dónde va: .github/workflows/tarjetas.yml, en el repositorio USUARIO/USUARIO.
+# No hay que cambiar nada: usa automáticamente el dueño del repositorio.
+
+name: Actualizar tarjetas del perfil
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # una vez al día, a las 03:00 UTC
+  push:
+    paths:
+      - ".github/workflows/tarjetas.yml" # también cuando cambias este archivo
+  workflow_dispatch: # y a mano, desde la pestaña Actions
+
+jobs:
+  tarjetas:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write # solo para guardar las imágenes en este repositorio
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Tarjeta de estadísticas
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Tarjeta de lenguajes
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Tarjeta de racha
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&theme=default&disable_animations=true
+          path: profile/streak.svg
+
+      - name: Guardar las tarjetas
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git commit -m "Actualizar tarjetas del perfil" || exit 0
+          git push
