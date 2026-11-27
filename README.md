@@ -30,3 +30,11 @@
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Angular](https://img.shields.io/badge/Angular-0F0F11?style=flat-square&logo=angular&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+
+## Mi actividad
+
+<a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="Racha en GitHub" /></a>
+
+![Lenguajes más usados](./profile/top-langs.svg)
+
+![Estadísticas](./profile/stats.svg)
