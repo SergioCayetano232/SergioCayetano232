@@ -12,11 +12,11 @@
 - 💼 Busco trabajo como desarrollador frontend o full stack junior, en Madrid o en remoto.
 - 📍 Madrid, España.
 
-## Proyectos destacados
-
 | Proyecto | Qué es | Verlo |
 | --- | --- | --- |
 | [SaldoCero](https://github.com/SergioCayetano232/SaldoCero) | Reparte los gastos de un viaje entre amigos y dice quién paga a quién. React, Supabase y PWA. | [Abrir la app](https://saldo-cero-eight.vercel.app) |
+| [Comanda](https://github.com/SergioCayetano232/Comanda) | Recibe pedidos online de un restaurante, los cobra con Stripe y los muestra al momento en la cocina. Next.js, Supabase y Stripe. | [Abrir la web](https://comanda-olive.vercel.app) |
+| [Hotel Cornisa](https://github.com/SergioCayetano232/hotel-cornisa) | Web de un hotel inventado en Madrid, con reserva por fechas y habitaciones que se recorren en 3D. TypeScript, Three.js y GSAP. | [Abrir la web](https://hotel-cornisa.vercel.app) |
 | [OposiTest](https://github.com/SergioCayetano232/OposiTest) | Tests y simulacros cronometrados para preparar una oposición. Angular, TypeScript, Node y MongoDB. | [Abrir la beta](https://oposi-test.vercel.app) |
 | [ConversorDivisas](https://github.com/SergioCayetano232/ConversorDivisas) | Extensión de Chrome que convierte divisas sin salir de la página. JavaScript sin dependencias. | [Código](https://github.com/SergioCayetano232/ConversorDivisas) |
 | [CryptoPriceTracker](https://github.com/SergioCayetano232/CryptoPriceTracker) | Bot de Telegram que avisa cuando una criptomoneda cruza un precio. Python, SQLite y Docker. | [Código](https://github.com/SergioCayetano232/CryptoPriceTracker) |
@@ -29,6 +29,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Angular](https://img.shields.io/badge/Angular-0F0F11?style=flat-square&logo=angular&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
 
 ## Mi actividad
