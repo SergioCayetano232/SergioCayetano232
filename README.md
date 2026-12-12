@@ -1,6 +1,6 @@
 # Hola, soy Sergio 👋
 
-**Desarrollador web junior. Hago frontend con React y Angular, y también el backend cuando el proyecto lo pide.**
+**Desarrollador Web Full Stack. Hago frontend con React y Angular, y también el backend cuando el proyecto lo pide.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square)](https://www.linkedin.com/in/sergio-cayetano-dev/)
 
@@ -9,7 +9,7 @@
 - 🎓 Técnico Superior en Desarrollo de Aplicaciones Web (DAW). Hice 500 h de prácticas como desarrollador frontend con React en el Departamento de Computación de la Universidad de Alcalá.
 - 🔭 Mantengo en producción una plataforma en Angular y TypeScript para una academia de preparación de oposiciones (cliente real).
 - 🌱 Ahora estudio la especialización de FP en Big Data.
-- 💼 Busco trabajo como desarrollador frontend o full stack junior, en Madrid o en remoto.
+- 💼 Busco trabajo como desarrollador frontend o full stack, en Madrid o en remoto.
 - 📍 Madrid, España.
 
 ## Proyectos destacados
